@@ -1,0 +1,9 @@
+.env
+.env.*
+.venv/
+.venv_old/
+.venv_py313/
+__pycache__/
+*.pyc
+output/
+secretaries/
